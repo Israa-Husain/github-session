@@ -1,0 +1,1 @@
+We are a happy JDB family. Our focus is to learn Java programming with full motivation. We have promisded to help each other throughout the course. Failure to fulfill our promise may result in a meeting with managment. 
